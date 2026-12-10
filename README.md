@@ -162,7 +162,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-[GPLv3](LICENSE)
+[MIT](LICENSE)
 
 ## Troubleshooting
 
